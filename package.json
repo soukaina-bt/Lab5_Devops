@@ -1,14 +1,11 @@
 {
   "name": "ci-cd-lab",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "CI/CD Lab",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "jest --runInBand"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
     "express": "^5.3.0"
   },
