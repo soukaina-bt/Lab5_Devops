@@ -6,9 +6,8 @@ app.get('/', (req, res) => {
   res.json({ message: 'Hello from CI/CD Lab!' });
 });
 
-// Route de santé (health check)
 app.get('/health', (req, res) => {
-  res.status(200).send('OK');
+  res.status(200).send('KO'); // Erreur : le test attend 'OK'
 });
 
 // Exporter l'application pour les tests
